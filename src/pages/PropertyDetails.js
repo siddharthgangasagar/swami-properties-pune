@@ -1,4 +1,4 @@
-﻿const PropertyDetails = () => {
+const PropertyDetails = () => {
   return (
     <div className="container py-5">
 

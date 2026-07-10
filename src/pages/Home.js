@@ -1,4 +1,4 @@
-﻿import Hero from "../Components/Hero/Hero";
+import Hero from "../Components/Hero/Hero";
 import FeaturedProperties from "../Components/FeaturedProperties/FeaturedProperties";
 import PropertyCategories from "../Components/PropertyCategories/PropertyCategories";
 import WhyChooseUs from "../Components/WhyChooseUs/WhyChooseUs";

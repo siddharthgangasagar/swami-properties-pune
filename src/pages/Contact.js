@@ -1,4 +1,4 @@
-﻿const Contact = () => {
+const Contact = () => {
   return (
     <div className="container py-5">
 
